@@ -1,0 +1,8 @@
+# Configuration ByteTrack pour Ultralytics
+tracker_type: bytetrack
+track_high_thresh: 0.25   # seuil de la 1re association (détections fiables)
+track_low_thresh: 0.10    # seuil bas : détections faibles récupérées en 2e passe
+new_track_thresh: 0.25    # seuil de création d'une nouvelle piste
+track_buffer: 30          # nb de frames avant de supprimer une piste perdue
+match_thresh: 0.80        # seuil IoU d'association
+fuse_score: true          # fusionne le score de confiance dans le coût d'association

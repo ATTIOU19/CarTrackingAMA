@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 300          # Mo : les vidéos de trafic dépassent vite 200 Mo
+enableXsrfProtection = true
+
+[theme]
+base = "dark"
+primaryColor = "#2E86DE"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Sorties d'inférence et vidéos de test
+runs/
+*.mp4
+*.avi
+*.mov
+*.mkv

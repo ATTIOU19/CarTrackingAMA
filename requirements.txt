@@ -1,0 +1,14 @@
+# Index CPU de PyTorch : les wheels "+cpu" sont préférées par pip (numéro de
+# version local plus élevé) et pèsent ~200 Mo au lieu de ~2,5 Go avec CUDA.
+# Indispensable pour tenir dans les quotas de Streamlit Community Cloud.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.36,<1.50
+# Volontairement non épinglé : best.pt provient d'un entraînement YOLO26,
+# seule une version récente d'Ultralytics sait charger ces poids.
+ultralytics
+torch
+torchvision
+opencv-python-headless>=4.9
+lap>=0.5.12
+pandas>=2.0
